@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.6.2] - 2026-12-10
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Sync main and remove .muros.lua
+- Build releases, drop github nix-cache
+- Retain five package revisions
+- Retain only latest binaries
+- Merge develop
+- Merge develop
+- Refactor: Streamline project structure and CI/CD workflows
+
+## [0.6.1] - 2026-12-10
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Add .cast.lua build config
+- Publish to cache.bresilla.com
+
 ## [0.6.0] - 2026-10-06
 
 ### <!-- 7 -->⚙️ Miscellaneous Tasks
